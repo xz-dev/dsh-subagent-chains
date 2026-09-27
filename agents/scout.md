@@ -4,7 +4,7 @@ description: Fast codebase recon that returns compressed context for handoff
 model: openai-api-extension/xl/gemini-3.8-flash-high
 thinking: medium
 context: fresh
-tools: read, grep, bash, write
+tools: read, grep, glob, bash, write
 output: context.md
 ---
 

@@ -5,7 +5,7 @@ aliases: Oracle
 model: openai-api-extension/gpt-6-astra
 thinking: max
 context: fork
-tools: read, grep, bash
+tools: read, grep, glob, bash
 ---
 
 

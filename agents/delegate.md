@@ -4,7 +4,7 @@ description: Lightweight subagent that inherits the parent model with no default
 model: openai-api-extension/devin/devin/swe-2
 thinking: high
 context: fresh
-tools: read, grep, bash, edit, write
+tools: read, grep, glob, bash, edit, write
 ---
 
 

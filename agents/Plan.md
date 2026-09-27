@@ -4,7 +4,7 @@ description: Planner for complex tasks and software development; plans require r
 model: openai-api-extension/gpt-6-astra
 thinking: max
 context: fork
-tools: read, grep, bash
+tools: read, grep, glob
 reads: context.md, research.md
 output: plan.md
 ---

@@ -105,7 +105,7 @@ test('tools dispatch named roles with fork/fresh, per-role tool scope, effort an
   assert.equal(result.ok, true);
   assert.equal(starts[0].provider, 'fork');
   assert.deepEqual(starts[0].request.agentOptions, { provider: 'gateway', model: 'gpt-6-astra', reasoningEffort: 'max' });
-  assert.deepEqual(starts[0].request.toolFilter.allow, ['read', 'grep', 'bash']);
+  assert.deepEqual(starts[0].request.toolFilter.allow, ['read', 'grep', 'glob']);
   const fresh = await tools.get('use_agent').execute({ agent: 'researcher', task: 'Research', context: 'fresh' }, exec);
   assert.equal(fresh.ok, true);
   assert.equal(starts[1].provider, 'spawn');
