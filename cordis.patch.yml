@@ -1,0 +1,7 @@
+# dsh-subagent-chains bundle patch: mounts the plugin into the profile's
+# assembly tree under the stable plugin id `subagent-chains`. At startup it
+# registers the `use_agent` tool (named agents from the bundled agents/*.md,
+# with ordered model fallback from the CHAINS table) and `list_chain_agents`.
+- insert:
+    - id: subagent-chains
+      name: 'dsh-subagent-chains'
