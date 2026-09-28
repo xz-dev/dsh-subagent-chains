@@ -1,6 +1,6 @@
 {
   "name": "dsh-subagent-chains",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Named-agent delegation with per-role ordered model fallback for DeepSeek Harness — a DSH port of the user's Pi subagent roster (pi-subagents agents/*.md + with-model-fallback.js CHAINS).",
   "type": "module",
   "main": "lib/index.js",

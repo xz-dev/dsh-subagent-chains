@@ -28,3 +28,7 @@ Agents cloned from Pi user overrides: `oracle`, `Plan`, `reviewer`, `reviewer-fi
 ## Third-party alternative
 
 `@aiwayds/dsh-subagent-registry@0.12.1` npm tarball (`/tmp/dshref/aiwayds-registry/package/`): MIT, peers `@deepseek-ai/dsh-tools`/`dsh-subagent`/`dsh-agent` `>=0.1.7-rc.1`, so pinned rc.2 satisfies peer range. It owns additional `use_agent` name (would conflict), uses continuable child/resume, and does not implement this Pi CHAINS fallback contract. Not installed.
+
+## 0.1.1
+
+- Effort clamp: DSH rejects a `reasoningEffort` the exact route does not list (`does not support reasoning effort`); Pi clamps with `clampThinkingLevel`. `use_agent` now resolves the route's efforts via `ctx.llm.resolveModelInfo` and clamps like Pi (nearest higher supported, else nearest lower). Found live: CHAINS `worker` glm-5.3/kimi-k3 `:medium`, `worker`/`evidence-auditor` grok-4.7 `:max` were unsupported on the gateway. Test: `effort clamps like Pi clampThinkingLevel`; live swe-2 `:low` → medium, child completed.

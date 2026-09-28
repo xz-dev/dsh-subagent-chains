@@ -148,3 +148,12 @@ test('background delegation reports DSH JobOutcome and writes configured output'
     rmSync(scratch, { recursive: true, force: true });
   }
 });
+
+test('effort clamps like Pi clampThinkingLevel (up first, then down)', async () => {
+  const { clampEffort } = await import('../lib/chains.js');
+  assert.equal(clampEffort('max', ['minimal', 'low', 'medium', 'high', 'xhigh']), 'xhigh');
+  assert.equal(clampEffort('medium', ['minimal', 'low', 'high', 'max']), 'high');
+  assert.equal(clampEffort('low', ['medium', 'high', 'max']), 'medium');
+  assert.equal(clampEffort('high', ['high']), 'high');
+  assert.equal(clampEffort('high', []), 'high');
+});
