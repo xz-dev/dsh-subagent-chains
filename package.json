@@ -16,7 +16,7 @@
     "cordis.patch.yml",
     "BEHAVIOR.md",
     "README.md",
-    "LICENSE"
+    "LICENSE", "LICENSE-MIT"
   ],
   "dsh": {
     "bundle": {
@@ -35,7 +35,7 @@
     "model-fallback"
   ],
   "author": "Xiangzhe",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/xz-dev/dsh-subagent-chains.git"
